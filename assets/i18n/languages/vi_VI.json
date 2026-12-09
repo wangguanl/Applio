@@ -323,7 +323,7 @@
     "Reverb Room Size": "Kích thước Phòng Reverb",
     "Reverb Wet Gain": "Độ khuếch đại ướt Reverb",
     "Reverb Width": "Độ rộng Reverb",
-    "Safeguard distinct consonants and breathing sounds to prevent electro-acoustic tearing and other artifacts. Pulling the parameter to its maximum value of 0.5 offers comprehensive protection. However, reducing this value might decrease the extent of protection while potentially mitigating the indexing effect.": "Bảo vệ các phụ âm riêng biệt và âm thanh hơi thở để ngăn chặn hiện tượng xé âm thanh điện và các tạp âm khác. Kéo tham số lên giá trị tối đa 0.5 sẽ cung cấp sự bảo vệ toàn diện. Tuy nhiên, việc giảm giá trị này có thể làm giảm mức độ bảo vệ nhưng có khả năng giảm thiểu hiệu ứng chỉ mục hóa.",
+    "Lower values reduce the index’s influence on voiceless consonants and breath sounds, helping preserve them during conversion. Protection is strongest at 0.0 and off at 0.5.": "Giá trị càng thấp thì chỉ mục càng ít ảnh hưởng đến phụ âm vô thanh và tiếng thở, giúp giữ được âm thanh gốc khi chuyển đổi. Đặt giá trị thành 0,0 để bảo vệ tối đa hoặc 0,5 để tắt bảo vệ.",
     "Sample Rate": "Tần số lấy mẫu",
     "Sample rate used for audio streaming. Specify the actual sample rate configured on your device, as drivers may report incorrect values.": "Tần số lấy mẫu được sử dụng cho phát trực tiếp âm thanh. Ghi đè điều này nếu driver báo tốc độ không chính xác (ví dụ 48000 Hz thay vì 44100 Hz).",
     "Sampling Rate": "Tốc độ Lấy mẫu",
@@ -475,5 +475,6 @@
     "[Support](https://discord.gg/wY7gmqTyEV) — [GitHub](https://github.com/IAHispano/Applio)": "[Support](https://discord.gg/wY7gmqTyEV) — [GitHub](https://github.com/IAHispano/Applio)",
     "true_pitch writes the real pitch, capped at the F0 ceiling. fold only repairs wrong-octave frames using half-pitch drives; use it with models trained on uncorrected labels to keep their timbre.": "true_pitch ghi lại cao độ thực, giới hạn ở mức trần F0. fold chỉ sửa các khung sai quãng tám bằng cách sử dụng half-pitch drives; hãy sử dụng nó với các model được huấn luyện trên nhãn chưa hiệu chỉnh để giữ nguyên âm sắc của chúng.",
     "{} plugin installed in {}! Restarting applio to apply the changes.": "Đã cài đặt plugin {} vào {}! Đang khởi động lại Applio để áp dụng các thay đổi.",
-    "{} saved in {}": "{} đã được lưu vào {}"
+    "{} saved in {}": "{} đã được lưu vào {}",
+    "Skipped because a previous step failed.": "Đã bỏ qua vì một bước trước đó thất bại."
 }

@@ -328,7 +328,7 @@
     "Reverb Room Size": "Reverb Room Size",
     "Reverb Wet Gain": "Reverb Wet Gain",
     "Reverb Width": "Reverb Width",
-    "Safeguard distinct consonants and breathing sounds to prevent electro-acoustic tearing and other artifacts. Pulling the parameter to its maximum value of 0.5 offers comprehensive protection. However, reducing this value might decrease the extent of protection while potentially mitigating the indexing effect.": "Safeguard distinct consonants and breathing sounds to prevent electro-acoustic tearing and other artifacts. Pulling the parameter to its maximum value of 0.5 offers comprehensive protection. However, reducing this value might decrease the extent of protection while potentially mitigating the indexing effect.",
+    "Lower values reduce the index’s influence on voiceless consonants and breath sounds, helping preserve them during conversion. Protection is strongest at 0.0 and off at 0.5.": "Lower values reduce the index’s influence on voiceless consonants and breath sounds, helping preserve them during conversion. Protection is strongest at 0.0 and off at 0.5.",
     "Sample Rate": "Sample Rate",
     "Sample rate used for audio streaming. Specify the actual sample rate configured on your device, as drivers may report incorrect values.": "Sample rate used for audio streaming. Specify the actual sample rate configured on your device, as drivers may report incorrect values.",
     "Sampling Rate": "Sampling Rate",
@@ -484,5 +484,6 @@
     "[Support](https://discord.gg/wY7gmqTyEV) — [GitHub](https://github.com/IAHispano/Applio)": "[Support](https://discord.gg/wY7gmqTyEV) — [GitHub](https://github.com/IAHispano/Applio)",
     "true_pitch writes the real pitch, capped at the F0 ceiling. fold only repairs wrong-octave frames using half-pitch drives; use it with models trained on uncorrected labels to keep their timbre.": "true_pitch writes the real pitch, capped at the F0 ceiling. fold only repairs wrong-octave frames using half-pitch drives; use it with models trained on uncorrected labels to keep their timbre.",
     "{} plugin installed in {}! Restarting applio to apply the changes.": "{} plugin installed in {}! Restarting applio to apply the changes.",
-    "{} saved in {}": "{} saved in {}"
+    "{} saved in {}": "{} saved in {}",
+    "Skipped because a previous step failed.": "Skipped because a previous step failed."
 }

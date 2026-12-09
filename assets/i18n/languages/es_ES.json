@@ -328,7 +328,7 @@
     "Reverb Room Size": "Tamaño de la Sala de la Reverb",
     "Reverb Wet Gain": "Ganancia Húmeda de la Reverb",
     "Reverb Width": "Anchura de la Reverb",
-    "Safeguard distinct consonants and breathing sounds to prevent electro-acoustic tearing and other artifacts. Pulling the parameter to its maximum value of 0.5 offers comprehensive protection. However, reducing this value might decrease the extent of protection while potentially mitigating the indexing effect.": "Protege las consonantes sordas y los sonidos de respiración para prevenir el desgarro electroacústico y otros artefactos. Llevar el parámetro a su valor máximo de 0.5 ofrece una protección completa. Sin embargo, reducir este valor puede disminuir el grado de protección mientras que potencialmente mitiga el efecto de la indexación.",
+    "Lower values reduce the index’s influence on voiceless consonants and breath sounds, helping preserve them during conversion. Protection is strongest at 0.0 and off at 0.5.": "Los valores más bajos reducen la influencia del índice sobre las consonantes sordas y los sonidos de la respiración, lo que ayuda a conservarlos durante la conversión. La protección es máxima en 0,0 y se desactiva en 0,5.",
     "Sample Rate": "Frecuencia de muestreo",
     "Sample rate used for audio streaming. Specify the actual sample rate configured on your device, as drivers may report incorrect values.": "Frecuencia de muestreo utilizada para la transmisión de audio. Anula esto si el controlador reporta una frecuencia incorrecta (p. ej. 48000 Hz en lugar de 44100 Hz).",
     "Sampling Rate": "Tasa de Muestreo",
@@ -484,5 +484,6 @@
     "[Support](https://discord.gg/wY7gmqTyEV) — [GitHub](https://github.com/IAHispano/Applio)": "[Soporte](https://discord.gg/wY7gmqTyEV) — [GitHub](https://github.com/IAHispano/Applio)",
     "true_pitch writes the real pitch, capped at the F0 ceiling. fold only repairs wrong-octave frames using half-pitch drives; use it with models trained on uncorrected labels to keep their timbre.": "true_pitch escribe el tono real, limitado por el techo de F0. fold solo repara fotogramas de octava incorrecta usando half-pitch drives; úsalo con modelos entrenados con etiquetas no corregidas para mantener su timbre.",
     "{} plugin installed in {}! Restarting applio to apply the changes.": "¡Plugin {} instalado en {}! Reiniciando Applio para aplicar los cambios.",
-    "{} saved in {}": "{} guardado en {}"
+    "{} saved in {}": "{} guardado en {}",
+    "Skipped because a previous step failed.": "Omitido porque falló un paso anterior."
 }

@@ -323,7 +323,7 @@
     "Reverb Room Size": "रिवर्ब रूम साइज",
     "Reverb Wet Gain": "रिवर्ब वेट गेन",
     "Reverb Width": "रिवर्ब विड्थ",
-    "Safeguard distinct consonants and breathing sounds to prevent electro-acoustic tearing and other artifacts. Pulling the parameter to its maximum value of 0.5 offers comprehensive protection. However, reducing this value might decrease the extent of protection while potentially mitigating the indexing effect.": "इलेक्ट्रो-अकॉस्टिक टियरिंग और अन्य आर्टिफैक्ट्स को रोकने के लिए विशिष्ट व्यंजनों और सांस लेने की ध्वनियों को सुरक्षित रखें। पैरामीटर को इसके अधिकतम मान 0.5 तक ले जाना व्यापक सुरक्षा प्रदान करता है। हालांकि, इस मान को कम करने से सुरक्षा की सीमा कम हो सकती है, जबकि इंडेक्सिंग प्रभाव को संभावित रूप से कम किया जा सकता है।",
+    "Lower values reduce the index’s influence on voiceless consonants and breath sounds, helping preserve them during conversion. Protection is strongest at 0.0 and off at 0.5.": "मान घटाने से अघोष व्यंजनों और साँस की आवाज़ों पर इंडेक्स का असर कम होता है। इससे रूपांतरण के दौरान उनकी मूल ध्वनि बनाए रखने में मदद मिलती है। 0.0 पर सुरक्षा सबसे ज़्यादा होती है और 0.5 पर बंद हो जाती है।",
     "Sample Rate": "सैम्पल रेट",
     "Sample rate used for audio streaming. Specify the actual sample rate configured on your device, as drivers may report incorrect values.": "ऑडियो स्ट्रीमिंग के लिए उपयोग किया जाने वाला सैम्पल रेट। यदि ड्राइवर गलत रेट रिपोर्ट करे तो इसे बदलें (जैसे 44100 Hz की जगह 48000 Hz)।",
     "Sampling Rate": "सैंपलिंग दर",
@@ -475,5 +475,6 @@
     "[Support](https://discord.gg/wY7gmqTyEV) — [GitHub](https://github.com/IAHispano/Applio)": "[Support](https://discord.gg/wY7gmqTyEV) — [GitHub](https://github.com/IAHispano/Applio)",
     "true_pitch writes the real pitch, capped at the F0 ceiling. fold only repairs wrong-octave frames using half-pitch drives; use it with models trained on uncorrected labels to keep their timbre.": "true_pitch वास्तविक pitch लिखता है, जिसे F0 ceiling पर सीमित किया जाता है। fold केवल half-pitch drives का उपयोग करके गलत-octave frames को ठीक करता है; उनके timbre को बनाए रखने के लिए इसे uncorrected labels पर प्रशिक्षित मॉडलों के साथ उपयोग करें।",
     "{} plugin installed in {}! Restarting applio to apply the changes.": "{} plugin {} में इंस्टॉल हो गया है! परिवर्तनों को लागू करने के लिए Applio को रीस्टार्ट किया जा रहा है।",
-    "{} saved in {}": "{} को {} में सेव किया गया"
+    "{} saved in {}": "{} को {} में सेव किया गया",
+    "Skipped because a previous step failed.": "पिछला चरण विफल होने के कारण यह चरण छोड़ दिया गया।"
 }

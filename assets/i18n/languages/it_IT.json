@@ -323,7 +323,7 @@
     "Reverb Room Size": "Dimensione Stanza Riverbero",
     "Reverb Wet Gain": "Guadagno Wet Riverbero",
     "Reverb Width": "Larghezza Riverbero",
-    "Safeguard distinct consonants and breathing sounds to prevent electro-acoustic tearing and other artifacts. Pulling the parameter to its maximum value of 0.5 offers comprehensive protection. However, reducing this value might decrease the extent of protection while potentially mitigating the indexing effect.": "Salva le consonanti distinte e i suoni del respiro per prevenire tearing elettro-acustico e altri artefatti. Portare il parametro al suo valore massimo di 0.5 offre una protezione completa. Tuttavia, ridurre questo valore potrebbe diminuire il grado di protezione, mitigando potenzialmente l'effetto di indicizzazione.",
+    "Lower values reduce the index’s influence on voiceless consonants and breath sounds, helping preserve them during conversion. Protection is strongest at 0.0 and off at 0.5.": "Valori più bassi riducono l’influenza dell’indice sulle consonanti sorde e sui suoni del respiro, aiutando a preservarli durante la conversione. La protezione è massima a 0,0 e si disattiva a 0,5.",
     "Sample Rate": "Frequenza di campionamento",
     "Sample rate used for audio streaming. Specify the actual sample rate configured on your device, as drivers may report incorrect values.": "Frequenza di campionamento utilizzata per lo streaming audio. Sovrascrivila se il driver riporta una frequenza errata (es. 48000 Hz invece di 44100 Hz).",
     "Sampling Rate": "Frequenza di Campionamento",
@@ -475,5 +475,6 @@
     "[Support](https://discord.gg/wY7gmqTyEV) — [GitHub](https://github.com/IAHispano/Applio)": "[Support](https://discord.gg/wY7gmqTyEV) — [GitHub](https://github.com/IAHispano/Applio)",
     "true_pitch writes the real pitch, capped at the F0 ceiling. fold only repairs wrong-octave frames using half-pitch drives; use it with models trained on uncorrected labels to keep their timbre.": "true_pitch scrive l'intonazione reale, limitata al soffitto F0. fold ripara solo i frame con ottava errata usando driver a metà pitch; usalo con modelli addestrati su label non corrette per mantenerne il timbro.",
     "{} plugin installed in {}! Restarting applio to apply the changes.": "Plugin {} installato in {}! Riavvio di Applio per applicare le modifiche.",
-    "{} saved in {}": "{} salvato in {}"
+    "{} saved in {}": "{} salvato in {}",
+    "Skipped because a previous step failed.": "Passaggio saltato perché un passaggio precedente non è riuscito."
 }
